@@ -1,0 +1,539 @@
+/* Reset cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    /* Màu xám nhạt hơi xanh, giúp mắt dễ chịu hơn */
+    background-color: #f0f2f5; 
+    
+    /* HOẶC dùng Gradient cực nhẹ để tạo chiều sâu */
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    background-attachment: fixed; /* Giữ nền cố định khi cuộn trang */
+}
+
+.header-container {
+    display: flex; /* Kích hoạt chế độ dàn hàng ngang */
+    justify-content: space-between; /* Đẩy 2 phần về 2 phía xa nhất */
+    align-items: center; /* Căn giữa theo chiều dọc */
+    padding: 20px 10%; /* Tạo khoảng cách thụt vào so với mép màn hình */
+    background-color: #6a1b9a; /* Màu tím hiện tại của bạn */
+        font-weight: bold;
+
+    color: white;
+}
+
+.header-left h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 32px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0;
+
+    /* Phần sửa lỗi đổ màu Gradient */
+    background: linear-gradient(to right, #ffffff, #dcdde1); /* Màu từ trắng sang xám nhạt */
+    -webkit-background-clip: text; /* Cắt nền theo khung chữ (Dành cho Chrome, Safari, Edge) */
+    background-clip: text;         /* Cắt nền theo khung chữ (Chuẩn quốc tế) */
+    color: transparent;            /* Quan trọng: Phải để màu chữ trong suốt thì nền mới hiện lên */
+    
+    /* Chống lỗi hiển thị trên một số trình duyệt cũ */
+    display: inline-block; 
+}
+
+/* Font cho dòng "CHIA SẺ TÀI LIỆU..." bên dưới */
+.header-left p {
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-top: 5px;
+    opacity: 0.9; /* Làm mờ nhẹ đi một chút để tôn vinh tên chính */
+    color: #f0f0f0;
+    /* Thêm chữ 'Montserrat' vào đầu và đảm bảo có sans-serif dự phòng */
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    /* Các thuộc tính khác giữ nguyên... */
+}
+.header-right {
+    text-align: right;
+    /* Bạn có thể thêm font-size hoặc style cho chữ ở đây */
+}
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Header */
+.main-header {
+    background: rgb(115, 39, 187);
+    padding: 30px 0;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.logo-text {
+    font-size: 32px;
+    color: #ffffff;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Kiểu dáng dòng Slogan ở giữa */
+.slogan-text {
+    font-family: 'Dancing Script', cursive; /* Sử dụng font cách điệu đã chọn */
+    font-size: 28px; /* Tùy chỉnh độ to nhỏ */
+    color: #ffd700; /* Màu vàng kim loại cho nổi bật trên nền tím */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* Tạo bóng cho chữ có chiều sâu */
+    white-space: nowrap; /* Đảm bảo chữ không bị xuống dòng */
+}
+
+/* Navbar */
+.navbar {
+    background-color: #7497f8;
+}
+
+
+.nav-links {
+    list-style: none;
+    display: flex; /* Kích hoạt Flexbox */
+    flex-wrap: nowrap; /* QUAN TRỌNG: Ép các mục không được xuống dòng */
+    align-items: center;
+    max-width: 1000px; /* Khớp với container của bạn */
+    margin: 0 auto;
+}
+
+.nav-links > li {
+    position: relative;
+    display: block; /* Đảm bảo li hoạt động tốt với flex */
+    flex-shrink: 0; /* Không cho phép các mục bị co lại quá mức */
+    border-right: 1px solid rgba(255, 255, 255, 0.3); /* Vách ngăn màu trắng mờ sẽ đẹp hơn trên nền xanh */
+}
+
+.nav-links > li:last-child {
+    border-right: none;
+}
+
+.nav-links > li > a {
+    display: block;
+    color: #000;
+    padding: 15px 18px; /* Giảm padding một chút để tiết kiệm diện tích */
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px; /* Cỡ chữ 13-14px là vừa đẹp */
+    font-family: 'Be Vietnam Pro', sans-serif;
+    text-transform: uppercase;
+    white-space: nowrap; /* Không cho chữ trong 1 mục bị xuống dòng */
+    transition: all 0.2s;
+}
+
+.nav-menu {
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(90deg, #6a11cb 0%, #2575fc 100%); /* Hiệu ứng gradient */
+    padding: 10px 0;
+}
+
+.nav-item {
+    color: white;
+    padding: 12px 20px;
+    border-radius: 25px; /* Bo tròn các đầu tab */
+    transition: all 0.3s ease; /* Hiệu ứng mượt mà */
+    margin: 0 5px;
+    font-weight: 500;
+}
+
+.nav-item:hover {
+    background: rgba(255, 255, 255, 0.2); /* Sáng lên khi di chuột */
+    transform: translateY(-3px); /* Nhảy nhẹ lên trên */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+/* Dropdown Menu */
+/* Dropdown Menu - Chỉnh cho chuyên nghiệp */
+
+.dropdown-content {
+    display: none;    
+    list-style: none;
+    position: absolute;
+    background-color: #ffffff; /* Đổi sang màu trắng */
+    min-width: 220px;
+    z-index: 100;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1); /* Thêm bóng đổ cho nhẹ nhàng */
+    border: 1px solid #eee;
+}
+
+.dropdown-content li a {
+    color: #333; /* Chữ màu xám đậm */
+    padding: 12px 15px;
+    text-decoration: none;
+    display: block;
+    border-bottom: 1px solid #f0f0f0; /* Vách ngăn ngang trong menu con */
+    font-size: 13px;
+    font-family: 'Be Vietnam Pro', sans-serif;
+    text-transform: none; /* Menu con không cần viết hoa hết */
+    font-weight: 400;
+}
+
+.dropdown-content li a:hover {
+    background-color: #f5f5f5;
+    color: #6a1b9a; /* Di chuột vào hiện màu tím thương hiệu */
+    padding-left: 20px; /* Hiệu ứng dịch chuyển nhẹ khi hover */
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+/* Search Section */
+.content-area {
+    background: white;
+    margin-top: 20px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.box-title {
+    border-left: 5px solid #5a16a8;
+    padding-left: 15px;
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #444444;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-style: italic;
+}
+
+/* List Items */
+.explore-more {
+    margin-top: 30px;
+}
+
+.section-label {
+    background: #f9f9f9;
+    padding: 10px;
+    font-size: 14px;
+    color: #666;
+    border-bottom: 1px solid #eee;
+}
+
+.list-items {
+    list-style: none;
+}
+
+.list-items li {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    color: #333;
+    cursor: pointer;
+}
+
+.list-items li:hover {
+    background-color: #fcfcfc;
+}
+
+.pdf-container {
+    margin-top: 20px;
+    background: #fff;
+    padding: 10px;
+    border: 1px solid #ddd;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Làm cho khung PDF co giãn tốt trên điện thoại */
+iframe {
+    border-radius: 4px;
+}
+
+/* Khung chứa các ô đề thi */
+.exam-grid {
+    display: flex;
+    flex-wrap: wrap; /* Cho phép xuống dòng khi hết chỗ */
+    gap: 20px;       /* Khoảng cách giữa các ô */
+    margin-top: 20px;
+}
+
+/* Từng ô đề thi (Card) */
+.exam-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    width: calc(50% - 10px); /* Chia làm 2 cột (trừ đi khoảng cách gap) */
+    transition: 0.3s;
+}
+
+/* Hiệu ứng khi di chuột vào ô */
+.exam-card:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border-color: #e74c3c;
+    transform: translateY(-3px);
+}
+
+.exam-icon {
+    font-size: 40px;
+    color: #e74c3c;
+    margin-right: 20px;
+}
+
+.exam-info strong {
+    display: block;
+    font-size: 18px;
+    color: #333;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.exam-info p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+/* Nút bấm xem đề */
+.view-btn {
+    display: inline-block;
+    padding: 8px 15px;
+    background: #e74c3c;
+    color: white !important;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.view-btn:hover {
+    background: #c0392b;
+}
+
+/* Responsive: Nếu màn hình nhỏ hơn 600px thì chỉ hiện 1 cột */
+@media (max-width: 600px) {
+    .exam-card {
+        width: 100%;
+    }
+}
+
+/* Khung bao ngoài cùng */
+.profile-wrapper {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    margin: 10px;
+}
+
+.box-title-main {
+    color: #7c2d8b;
+    border-bottom: 2px solid #7c2d8b;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+/* Chia 2 cột bằng Flexbox */
+.profile-container-inner {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+/* Cột bên trái */
+.profile-sidebar {
+    flex: 0 0 250px;
+    text-align: center;
+}
+
+.avatar-modern {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+    border: 3px solid #fff;
+}
+
+.social-pills {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.pill {
+    padding: 10px;
+    border-radius: 8px;
+    color: white !important;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+    display: block;
+}
+
+.fb { background: #1877F2; }
+.tt { background: #000; }
+.ig { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+
+.pill:hover { transform: scale(1.03); opacity: 0.9; }
+
+/* Cột bên phải */
+.profile-body {
+    flex: 1;
+}
+
+.section-h {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+/* Hiệu ứng Timeline */
+.timeline-item {
+    border-left: 3px solid #7c2d8b;
+    padding-left: 20px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -8px;
+    top: 0;
+    width: 13px;
+    height: 13px;
+    background: #7c2d8b;
+    border-radius: 50%;
+}
+
+.year {
+    font-weight: bold;
+    color: #7c2d8b;
+    display: block;
+    font-size: 0.9rem;
+}
+
+/* Nút sở thích */
+.hobby-tags {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.tag {
+    background: #f0f2f5;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    color: #555;
+    border: 1px solid #ddd;
+    transition: 0.3s;
+}
+
+.tag:hover {
+    background: #7c2d8b;
+    color: #fff;
+}
+
+.content-area {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 50px; /* Tăng padding để nội dung không bị sát mép */
+    text-align: center; /* Căn giữa toàn bộ chữ */
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    max-width: 900px;
+    margin: 40px auto; /* Đẩy khung xuống một chút cho thoáng */
+}
+
+.slider-wrapper {
+    overflow: hidden; /* cực kỳ quan trọng */
+    position: relative;
+}
+
+.slider {
+    display: flex;
+    transition: transform 0.5s ease;
+    width: 200%; /* QUAN TRỌNG */
+}
+
+/* Đảm bảo khung swiper có kích thước cụ thể */
+.swiper {
+    width: 100%;
+    height: auto;
+    overflow: hidden; /* Quan trọng: để ẩn các slide chưa xuất hiện */
+    position: relative;
+}
+
+.swiper-slide {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    padding: 20px 0;
+}
+
+.slide {
+    min-width: 100%;
+    padding: 20px;
+}
+
+/* nút trái phải */
+.nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #6a0dad;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 20px;
+    border-radius: 50%;
+    z-index: 10;
+}
+
+.nav-btn.left {
+    left: 10px;
+}
+
+.nav-btn.right {
+    right: 10px;
+}
+
+.search-bar {
+    display: flex;
+    justify-content: flex-end;
+    padding: 15px 30px;
+}
+
+.search-bar input {
+    width: 250px;
+    padding: 10px;
+    border: 2px solid #6a0dad;
+    border-radius: 20px 0 0 20px;
+    outline: none;
+}
+
+.search-bar button {
+    padding: 10px 15px;
+    border: none;
+    background: #6a0dad;
+    color: white;
+    border-radius: 0 20px 20px 0;
+    cursor: pointer;
+}

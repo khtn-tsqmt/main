@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website của thầy Tiệp dạy toán</title>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700&family=Montserrat:wght@800&display=swap&subset=vietnamese" rel="stylesheet">    
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+</head>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<body>
+
+    <header class="header-container">
+    <div class="header-left">
+        <h1>TIỆP MATH</h1>
+        <p>CHIA SẺ TÀI LIỆU, ĐỀ THI TOÁN MIỄN PHÍ</p>
+    </div>
+
+    <div class="header-center">
+        <span class="slogan-text">Học - học nữa - học mãi</span>
+    </div>
+
+        <!-- Thanh tìm kiếm -->
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Tìm kiếm tài liệu ...">
+            <button onclick="searchExam()">🔍</button>
+        </div>
+    </div>
+</header>
+
+<nav class="navbar">
+
+    <div class="container">
+        <ul class="nav-links">
+            <li><a href="#trang-chu"><i class="fa fa-home"></i></a></li>
+            <li><a href="#vung-banthan">ABOUT ME</a></li> 
+            
+            <li class="dropdown">
+                <a href="javascript:void(0)">TOÁN 9 <i class="fa fa-chevron-down"></i></a>
+                <ul class="dropdown-content">
+                    <li><a href="#vung-thi-thu-9">ĐỀ THI THỬ 9 LÊN 10</a></li>
+                    <li><a href="#vung-de-cuong-9-gk2">ĐỀ CƯƠNG ÔN TẬP</a></li>
+                    <li><a href="#vung-gk2-9">ĐỀ THI GIỮA KÌ II</a></li>
+                </ul>
+            </li>
+
+            <li class="dropdown">
+                <a href="javascript:void(0)">TOÁN 10 <i class="fa fa-chevron-down"></i></a>
+                <ul class="dropdown-content">
+                    <li><a href="#vung-de-thi-10">ĐỀ THI GIỮA KÌ II</a></li>
+                    <li><a href="#vung-de-cuong-10">ĐỀ CƯƠNG ÔN TẬP</a></li>
+                    <li><a href="#vung-tai-lieu-10">TÀI LIỆU TOÁN 10</a></li>
+                </ul>
+            </li>
+
+            <li class="dropdown">
+                <a href="javascript:void(0)">TOÁN 11 <i class="fa fa-chevron-down"></i></a>
+                <ul class="dropdown-content">
+                    <li><a href="#vung-giua-ki-1-toan11">ĐỀ THI GIỮA KÌ I</a></li>
+                    <li><a href="#vung-giua-ki-2-toan11">ĐỀ THI GIỮA KÌ II</a></li>
+                    <li><a href="#vung-de-cuong-11">ĐỀ CƯƠNG ÔN TẬP</a></li>
+                    <li><a href="#vung-tai-lieu-11">TÀI LIỆU TOÁN 11</a></li>
+
+                </ul>
+            </li>
+
+            <li class="dropdown">
+                <a href="javascript:void(0)">TOÁN 12 <i class="fa fa-chevron-down"></i></a>
+                <ul class="dropdown-content">
+                    <li><a href="#vung-giua-ki-1-toan12">ĐỀ THI GIỮA KÌ I</a></li>
+                    <li><a href="#vung-giua-ki-2">ĐỀ THI GIỮA KÌ II</a></li>
+                    <li><a href="#vung-tai-lieu-12">TÀI LIỆU ÔN THI THPT</a></li>
+                </ul>
+            </li>
+
+            <li class="dropdown">
+                <a href="javascript:void(0)">ĐỀ THI THPT <i class="fa fa-paper-plane"></i></a>
+                <ul class="dropdown-content">
+                    <li><a href="#vung-thi-thu-2025">ĐỀ THI THỬ THPT</a></li>
+                    <li><a href="#vung-chinhthuc">ĐỀ THPT CHÍNH THỨC</a></li>
+                </ul>
+            </li>
+            
+            <li class="dropdown">
+                <a href="javascript:void(0)">TOÁN CAO CẤP</a>
+                <ul class="dropdown-content">
+                    <li><a href="#">UPDATING...</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+        <main class="container content-area">
+    <div id="trang-chu" class="page-content">
+        <section class="welcome-hero">
+    <div class="welcome-content">
+        <h2>Chào mừng bạn đến với <span class="highlight">Tiệp Math</span></h2>
+        <p>Kho tài liệu ôn thi môn Toán chất lượng cao, từ cơ bản đến nâng cao. Chúc các bạn học tập thật tốt và đạt kết quả cao!</p>
+        <div class="welcome-buttons">
+            <a href="#" class="btn-primary">Xem tài liệu mới</a>
+            <a href="#" class="btn-secondary">Đăng ký học</a>
+        </div>
+    </div>
+    <div class="welcome-image">
+        <img src="logostudy.png" alt="Toán học">
+    </div>
+        </section>
+        </div>
+    
+<div id="vung-giua-ki-2" class="page-content" style="display:none;">
+    <h3 class="box-title">ĐỀ THI GIỮA KÌ II - TOÁN 12</h3>
+    
+    <div class="exam-grid">
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề thi giữa kì II THPT Lê Viết Thuật</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="gk12-v3-2026-chinhthuc.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề thi giữa kì II THPT Huỳnh Thúc Kháng</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="gk12-v1-2026-chinhthuc.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề thi giữa kì II THPT Hà Huy Tập</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="gk12-v2-chinhthuc.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề ôn tập giữa kì II</strong>
+                <p>Đề ôn tập</p>
+                <a href="gk12-v1-2026.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div id="vung-giua-ki-2-toan11" class="page-content" style="display:none;">
+    <h3 class="box-title">ĐỀ THI GIỮA KÌ II - TOÁN 11</h3>
+    
+    <div class="exam-grid">
+        
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề thi giữa kì II THPT Lê Viết Thuật</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="gk11-v3-chinhthuc.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề thi giữa kì II THPT Hà Huy Tập</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="gk11-v2-chinhthuc.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+
+                <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề thi giữa kì II THPT Huỳnh Thúc Kháng</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="gk11-v1-chinhthuc.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+
+        </div>
+    </div>
+</div>
+
+<div id="vung-giua-ki-1-toan11" class="page-content" style="display:none;">
+    <h3 class="box-title">ĐỀ THI GIỮA KÌ II - TOÁN 11</h3>
+    
+    <div class="exam-grid">
+        
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề thi giữa kì I THPT Huỳnh Thúc Kháng</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="gk1-11-v1-2026.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div id="vung-giua-ki-1-toan12" class="page-content" style="display:none;">
+    <h3 class="box-title">ĐỀ THI GIỮA KÌ II - TOÁN 12</h3>
+    
+    <div class="exam-grid">
+        
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề thi giữa kì I THPT Huỳnh Thúc Kháng</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="gk1-12-v1-2026.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div id="vung-de-thi-10" class="page-content" style="display:none;">
+    <h3 class="box-title">ĐỀ THI GIỮA KÌ II - TOÁN 10</h3>
+    
+    <div class="exam-grid">
+
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề thi giữa kì II THPT Chuyên Đại học Vinh</strong>
+                <p>Đề ôn tập</p>
+                <a href="gk10-bo-chinhthuc.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề thi giữa kì II THPT Huỳnh Thúc Kháng</strong>
+                <p>Đề ôn tập</p>
+                <a href="gk10-v1-chinhthuc.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="vung-de-cuong-10" class="page-content" style="display:none;">
+    <h3 class="box-title">ĐỀ CƯƠNG ÔN TẬP - TOÁN 10</h3>
+    
+    <div class="exam-grid">
+        
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề ôn tập giữa kì II số 1</strong>
+                <p>theo ma trận THPT Lê Viết Thuật</p>
+                <a href="test10gk2-v3.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề ôn tập giữa kì II số 2</strong>
+                <p>theo ma trận THPT Lê Viết Thuật</p>
+                <a href="test10gk2-v3-2.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+
+                <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề ôn tập giữa kì II số 3</strong>
+                <p>theo ma trận THPT Huỳnh Thúc Kháng</p>
+                <a href="test10gk2-v1.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="vung-de-cuong-11" class="page-content" style="display:none;">
+    <h3 class="box-title">ĐỀ THI GIỮA KÌ II - TOÁN 11</h3>
+    
+    <div class="exam-grid">
+        
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề ôn tập giữa kì II số 1</strong>
+                <p>Đề ôn tập</p>
+                <a href="test11gk2.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+
+                <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề ôn tập giữa kì II số 2</strong>
+                <p>Đề ôn tập</p>
+                <a href="test11gk2-v2.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div id="vung-thi-thu-9" class="page-content" style="display:none;">
+    <h3 class="box-title">ĐỀ THI THỬ 9 LÊN 10</h3>
+    
+    <div class="exam-grid">
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề thi thử 9 lên 10 trường THCS Hưng Lộc</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="thithu9-hloc.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>        
+
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề thi thử 9 lên 10 trường THCS Hưng Dũng</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="thi-thu-9.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+                <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề minh họa thi thử 9 lên 10</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="thi-thu-9-2.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+    </div>
+</div> 
+
+<div id="vung-de-cuong-9-gk2" class="page-content" style="display:none;">
+    <h3 class="box-title">ĐỀ CƯƠNG ÔN TẬP TOÁN 9</h3>
+    
+    <div class="exam-grid">
+        
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề cương ôn tập toán 9 - giữa kì II</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="decuong9.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+    </div>
+</div> 
+
+<div id="vung-gk2-9" class="page-content" style="display:none;">
+    <h3 class="box-title">ĐỀ THI GIỮA KÌ II TOÁN 9</h3>
+    
+    <div class="exam-grid">
+        
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề thi giữa kì II trường THCS Hưng Lộc</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="gk9-hungloc.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề ôn tập thi giữa kì II</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="gk9-ontap.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+    </div>
+</div> 
+
+<div id="vung-chinhthuc" class="page-content" style="display:none;">
+    <h3 class="box-title">ĐỀ THI THPT QUỐC GIA CHÍNH THỨC</h3>
+    
+    <div class="exam-grid">
+        
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Đề thi tốt nghiệp THPT Quốc gia năm 2025</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="de-chinhthuc-2025.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div id="vung-thi-thu-2025" class="page-content" style="display:none;"> 
+<h3 class="box-title">ĐỀ THI THỬ THPT QUỐC GIA</h3>
+
+    <div class="swiper mySwiper"> 
+        
+        <div class="swiper-wrapper">
+            <div class="swiper-slide">
+                <h2>Năm học 2025-2026</h2>
+                <div class="exam-grid">
+                    <div class="exam-card">
+                        <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+                        <div class="exam-info">
+                            <strong>Đề thi thử cụm liên trường THPT Hà Tĩnh</strong>
+                            <p>Năm học 2025-2026</p>
+                            <a href="thi-thu-ha-tinh.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+                        </div>
+                    </div>
+
+                <div class="exam-card">
+                    <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+                    <div class="exam-info">
+                        <strong>Đề thi thử trường THPT Cửa Lò</strong>
+                        <p>Năm học 2025-2026</p>
+                        <a href="thi-thu-cua-lo.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+                    </div>
+                </div>     
+
+                <div class="exam-card">
+                    <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+                    <div class="exam-info">
+                        <strong>Đề thi thử cụm trường Phan Bội Châu - Chuyên Hà Tĩnh lần 2</strong>
+                        <p>Năm học 2025 - 2026</p>
+                        <a href="thi-thu-phan-2.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+                    </div>
+                </div>
+
+                <div class="exam-card">
+                    <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+                    <div class="exam-info">
+                        <strong>Đề thi thử liên trường Nghệ An lần 2</strong>
+                        <p>Năm học 2025-2026</p>
+                        <a href="thi-thu-nghe-an-2.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+                    </div>
+                </div>
+                
+                <div class="exam-card">
+                    <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+                    <div class="exam-info">
+                        <strong>Đề thi thử liên trường Nghệ An lần 1</strong>
+                        <p>Năm học 2025-2026</p>
+                        <a href="thi-thu-nghe-an-1.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+                    </div>
+                </div>
+                
+                <div class="exam-card">
+                    <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+                    <div class="exam-info">
+                        <strong>Đề thi thử cụm trường Phan Bội Châu - Chuyên Hà Tĩnh lần 1</strong>
+                        <p>Năm học 2025-2026</p>
+                        <a href="thi-thu-phan-1.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+                    </div>
+                </div>
+                    <div class="exam-card">
+                        <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+                        <div class="exam-info">
+                            <strong>Đề thi thử chuyên Đại học Vinh</strong>
+                            <p>Năm học 2025-2026</p>
+                            <a href="thithubo.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <h2>Năm học 2024-2025</h2>
+                <div class="exam-grid">
+                <div class="exam-card">
+                        <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+                        <div class="exam-info">
+                            <strong>Đề thi thử liên trường Nghệ An lần 3</strong>
+                            <p>Năm học 2024-2025</p>
+                            <a href="thi-thu-nghe-an-3-2025.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+                        </div>
+                    </div>
+                <div class="exam-card">
+                        <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+                        <div class="exam-info">
+                            <strong>Đề thi thử liên trường Nghệ An lần 2</strong>
+                            <p>Năm học 2024-2025</p>
+                            <a href="thi-thu-nghe-an-2-2025.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-pagination"></div>
+    </div>
+</div>
+
+
+<div id="vung-banthan" class="page-content" style="display:none;">
+    <div class="profile-wrapper">
+        <h3 class="box-title-main">ABOUT ME</h3>
+        
+        <div class="profile-container-inner">
+            <div class="profile-sidebar">
+                <div class="image-container">
+                    <img src="hinhtiep.jpg" class="avatar-modern">
+                    <div class="status-dot"></div>
+                </div>
+                <div class="social-pills">
+                    <a href="https://facebook.com/tiepkcdhv" target="_blank" class="pill fb"><i class="fab fa-facebook"></i> Facebook</a>
+                    <a href="https://tiktok.com/@tiepkcdhv" target="_blank" class="pill tt"><i class="fab fa-tiktok"></i> Tiktok</a>
+                    <a href="https://instagram.com/tiepkcdhv99" target="_blank" class="pill ig"><i class="fab fa-instagram"></i> Instagram</a>
+                </div>
+            </div>
+
+            <div class="profile-body">
+                <div class="info-section">
+                    <h4 class="section-h"><i class="fas fa-university"></i> HÀNH TRÌNH HỌC VẤN</h4>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="year">2014 - 2017</span>
+                            <p><strong>Cấp 3:</strong> THPT Chuyên Đại học Vinh</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="year">2017 - 2021</span>
+                            <p><strong>Đại học:</strong> Sư phạm Toán chất lượng cao - ĐH Vinh</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="year">2022 - 2024</span>
+                            <p><strong>Cao học:</strong> Thạc sĩ Lý thuyết xác suất và thống kê Toán học - ĐH Vinh</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <h4 class="section-h"><i class="fas fa-gamepad"></i> SỞ THÍCH & ĐAM MÊ</h4>
+                    <div class="hobby-tags">
+                        <span class="tag">Giải toán<i class="fa-solid fa-pen"></i></span>
+                        <span class="tag">Lập trình<i class="fa-brands fa-python"></i></span>
+                        <span class="tag">Cờ vua<i class="fa-solid fa-chess-pawn"></i></span>
+                        <span class="tag">Cầu lông<i class="fa-solid fa-shuttlecock"></i></span>
+                        <span class="tag">Bóng đá<i class="fa-solid fa-futbol"></i></span>
+                        <span class="tag">Billiards<i class="fa-solid fa-bowling-ball"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="vung-tai-lieu-10" class="page-content" style="display:none;">
+    <h3 class="box-title">TÀI LIỆU TOÁN 10</h3>
+    
+    <div class="exam-grid">
+
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>BA ĐƯỜNG CÔNIC SỐ 2</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="ba-duong-conic-2.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+    
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>BA ĐƯỜNG CÔNIC SỐ 1</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="ba-duong-conic.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+    
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>PHƯƠNG TRÌNH ĐƯỜNG TRÒN</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="pt-dt-10.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+            
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>QUY TẮC ĐẾM</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="quy-tac-dem-10.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+    
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>HOÁN VỊ - TỔ HỢP - CHỈNH HỢP</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="hoan-vi-to-hop-10.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div id="vung-tai-lieu-11" class="page-content" style="display:none;">
+    <h3 class="box-title">TÀI LIỆU TOÁN 11</h3>
+    
+    <div class="exam-grid">
+
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>CÔNG THỨC CỘNG XÁC SUẤT</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="cong-xac-suat-11.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>  
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>BIẾN CỐ HỢP - BIẾN CỐ GIAO - BIẾN CỐ ĐỘC LẬP</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="bien-co-doc-lap-11.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>  
+
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>GÓC NHỊ DIỆN</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="goc-nhi-dien.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>        
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>ĐƯỜNG THẲNG VUÔNG GÓC VỚI MẶT PHẲNG</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="dt-vg-mp.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+    
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>HAI ĐƯỜNG THẲNG VUÔNG GÓC</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="hai-dt-vg.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="vung-tai-lieu-12" class="page-content" style="display:none;">
+    <h3 class="box-title">TÀI LIỆU ÔN THI THPT QUỐC GIA</h3>
+    
+    <div class="exam-grid">
+        
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Tổng hợp 8 chuyên đề trọng tâm ôn thi THPT Quốc gia</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="tonghop12.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+    
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Ôn tập chủ đề xác suất cổ điển</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="xacsuat.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Tổng hợp công thức hình học 12</strong>
+                <p>Năm học 2025 - 2026</p>
+                <a href="full-hinh-12.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Ứng dụng hình học giải tích trong không gian</strong>
+                <p>Năm học 2025-2026</p>
+                <a href="giai-tich-hinh-hoc.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Ứng dụng tích phân nâng cao</strong>
+                <p>Năm học 2025-2026</p>
+                <a href="ung-dung-tich-phan.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Phương trình mặt phẳng - nhận biết</strong>
+                <p>Năm học 2025-2026</p>
+                <a href="ptmp-nb.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Phương trình mặt phẳng - thông hiểu - vận dụng thấp</strong>
+                <p>Năm học 2025-2026</p>
+                <a href="ptmp-th.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Phương trình mặt phẳng - vận dụng cao</strong>
+                <p>Năm học 2025-2026</p>
+                <a href="ptmp-vd.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+
+        <div class="exam-card">
+            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+            <div class="exam-info">
+                <strong>Ứng dụng tích phân tính diện tích - thể tích</strong>
+                <p>Năm học 2025-2026</p>
+                <a href="ung-dung-tich-phan-dttt.pdf" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+</main>
+
+    </main>
+
+<script>
+    // 1. Tìm các nút bấm và các vùng nội dung
+    const nutBam = document.querySelectorAll('.nav-links a');
+    const cacVungNoiDung = document.querySelectorAll('.page-content');
+
+    // 2. Lập trình cho từng nút bấm
+    nutBam.forEach(nut => {
+        nut.addEventListener('click', function(e) {
+            // Nếu link bắt đầu bằng dấu # thì mới xử lý ẩn hiện
+            if (this.getAttribute('href').startsWith('#')) {
+                e.preventDefault(); // Không cho trang web tải lại
+
+                // Bước A: Ẩn tất cả các vùng nội dung đi
+                cacVungNoiDung.forEach(vung => vung.style.display = 'none');
+
+                // Bước B: Lấy cái ID từ nút vừa bấm (ví dụ: #vung-de-thi)
+                const idMucTieu = this.getAttribute('href');
+
+                // Bước C: Hiện cái vùng có ID đó lên
+                document.querySelector(idMucTieu).style.display = 'block';
+            }
+        });
+    });
+
+    document.querySelectorAll('.menu-parent').forEach(item => {
+    item.addEventListener('click', function(e) {
+        e.preventDefault(); // chặn chuyển trang
+    });
+});
+</script>
+
+<script>
+  // Khởi tạo Swiper
+  var swiper = new Swiper(".mySwiper", {
+    slidesPerView: 1,      // Chỉ hiện 1 slide mỗi lần
+    spaceBetween: 30,     // Khoảng cách giữa các slide
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+  });
+</script>
+
+<script>
+function searchExam() {
+    let input = document.getElementById("searchInput").value.toLowerCase();
+    let cards = document.querySelectorAll(".exam-card");
+    let allSections = document.querySelectorAll(".page-content");
+
+    // Nếu ô tìm kiếm trống, trả lại giao diện Menu bình thường
+    if (input.trim() === "") {
+        // Hiện lại tất cả các card để khi bấm Menu nó vẫn hiện ra
+        cards.forEach(card => card.style.display = ""); 
+        
+        // Chỉ hiện trang chủ, ẩn các phần khác (đúng logic ban đầu của bạn)
+        allSections.forEach(vung => vung.style.display = 'none');
+        document.getElementById('trang-chu').style.display = 'block';
+        return;
+    }
+
+    // Khi đang TÌM KIẾM:
+    allSections.forEach(vung => {
+        let hasMatch = false;
+        let areaCards = vung.querySelectorAll(".exam-card");
+
+        areaCards.forEach(card => {
+            if (card.innerText.toLowerCase().includes(input)) {
+                card.style.display = ""; // Hiện card khớp
+                hasMatch = true;
+            } else {
+                card.style.display = "none"; // Ẩn card không khớp
+            }
+        });
+
+        // Nếu trong vùng (Toán 10, 11...) có ít nhất 1 card khớp, thì hiện cả vùng đó lên
+        vung.style.display = hasMatch ? "block" : "none";
+    });
+    
+    // Ẩn luôn phần Welcome Hero cho đỡ vướng khi tìm kiếm
+    if(document.querySelector(".welcome-hero")) {
+        document.querySelector(".welcome-hero").style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>
