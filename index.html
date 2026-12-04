@@ -4,15 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Website unofficial của Khoa KHTN - Phân hiệu 2 trường TSQ Miền Trung</title>
-    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700&family=Montserrat:wght@800&display=swap&subset=vietnamese" rel="stylesheet">    
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Montserrat:wght@800&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
 </head>
 <body>
 
-    <header class="header-container">
+<header class="header-container">
     <div class="header-left">
         <h1>HOÀN TENNIS CLUB</h1>
         <p>LƯU TRỮ TÀI LIỆU KHOA KHTN</p>
@@ -22,142 +23,95 @@
         <span class="slogan-text">Học - học nữa - học mãi</span>
     </div>
 
-        <!-- Thanh tìm kiếm -->
-        <div class="search-bar">
-            <input type="text" id="searchInput" placeholder="Tìm kiếm tài liệu ...">
-            <button onclick="searchExam()">🔍</button>
-        </div>
+    <div class="search-bar">
+        <input type="search" id="searchInput" placeholder="Tìm kiếm tài liệu ..." aria-label="Tìm kiếm tài liệu">
+        <button type="button" onclick="searchExam()" aria-label="Tìm kiếm"><i class="fa-solid fa-magnifying-glass"></i></button>
+    </div>
 </header>
 
 <nav class="navbar">
-
     <div class="container">
-        <ul class="nav-links">
-            <li><a href="#trang-chu"><i class="fa fa-home"></i></a></li>
-            <li><a href="#vung-banthan">ABOUT US</a></li> 
-            
-            <li class="dropdown">
-                <a href="javascript:void(0)">TOÁN HỌC <i class="fa fa-calculator"></i></a>
-                <ul class="dropdown-content">
-                    <li><a href="#de-thi-chinh-thuc-toan">ĐỀ THI CHÍNH THỨC</a></li>
-                    <li><a href="#ke-hoach-bai-day">KẾ HOẠCH BÀI DẠY</a></li>
-                </ul>
-            </li>
-
-            <li class="dropdown">
-                <a href="javascript:void(0)">VẬT LÝ <i class="fa fa-atom"></i></a>
-                <ul class="dropdown-content">
-                    <li><a href="#vung-de-thi-10">ĐỀ THI CHÍNH THỨC</a></li>
-                    <li><a href="#vung-de-cuong-10">KẾ HOẠCH BÀI DẠY</a></li>
-                </ul>
-            </li>
-
-            <li class="dropdown">
-                <a href="javascript:void(0)">HÓA HỌC <i class="fa fa-flask"></i></a>
-                <ul class="dropdown-content">
-                    <li><a href="#vung-giua-ki-1-toan11">ĐỀ THI CHÍNH THỨC</a></li>
-                    <li><a href="#vung-giua-ki-2-toan11">KẾ HOẠCH BÀI DẠY</a></li>
-
-                </ul>
-            </li>
-
-            <li class="dropdown">
-                <a href="javascript:void(0)">SINH HỌC <i class="fa fa-dna"></i></a>
-                <ul class="dropdown-content">
-                    <li><a href="#vung-giua-ki-1-toan12">ĐỀ THI CHÍNH THỨC</a></li>
-                    <li><a href="#vung-giua-ki-2">KẾ HOẠCH BÀI DẠY</a></li>
-                </ul>
-            </li>
-
-            <li class="dropdown">
-                <a href="javascript:void(0)">CÁC LOẠI SỔ SÁCH <i class="fa fa-paper-plane"></i></a>
-                <ul class="dropdown-content">
-                    <li><a href="#so-sach-dang">ĐẢNG</a></li>
-                    <li><a href="#mau-giay-to">MẪU GIẤY TỜ</a></li>
-                </ul>
-            </li>
-            
-            <li class="dropdown">
-                <a href="javascript:void(0)">KHÁC</a>
-                <ul class="dropdown-content">
-                    <li><a href="#">UPDATING...</a></li>
-                </ul>
-            </li>
-        </ul>
+        <button type="button" id="navToggle" class="nav-toggle" aria-label="Mở menu" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i> Menu
+        </button>
+        <!-- Menu được script.js tạo từ MENU trong data.js -->
+        <ul class="nav-links" id="nav-links"></ul>
     </div>
 </nav>
 
-        <main class="container content-area">
+<main class="container content-area">
+
     <div id="trang-chu" class="page-content">
         <section class="welcome-hero">
-    <div class="welcome-content">
-        <h2>Chào mừng bạn đến với <span class="highlight">Hoàn Tennis Club</span></h2>
-        <p>Kho lưu trữ tài liệu chung của Khoa KHTN - Phân hiệu 2 trường TSQ Miền Trung</p>
-        <div class="welcome-buttons">
-            <a href="#" class="btn-primary">Xem tài liệu mới</a>
-            <a href="#" class="btn-secondary">Truy cập nhiều nhất</a>
-        </div>
-    </div>
-    <div class="welcome-image">
-        <img src="logostudy.png" alt="Toán học">
-    </div>
+            <div class="welcome-image">
+                <img src="logostudy.png" alt="Logo Hoàn Tennis Club" width="220" height="220">
+            </div>
+            <div class="welcome-content">
+                <h2>Chào mừng bạn đến với <span class="highlight">Hoàn Tennis Club</span></h2>
+                <p>Kho lưu trữ tài liệu chung của Khoa KHTN - Phân hiệu 2 trường TSQ Miền Trung</p>
+                <div class="welcome-buttons">
+                    <a href="#toan-de-thi" class="btn-primary">Xem tài liệu mới</a>
+                    <a href="#so-sach-dang" class="btn-secondary">Truy cập nhiều nhất</a>
+                </div>
+            </div>
         </section>
-        </div>
+    </div>
 
     <!-- Các mục tài liệu được script.js tạo từ data.js -->
     <div id="danh-sach-tai-lieu"></div>
 
-<div id="vung-banthan" class="page-content" style="display:none;">
-    <div class="profile-wrapper">
-        <h3 class="box-title-main">ABOUT ME</h3>
-        
-        <div class="profile-container-inner">
-            <div class="profile-sidebar">
-                <div class="image-container">
-                    <img src="hinhtiep.jpg" class="avatar-modern">
-                    <div class="status-dot"></div>
-                </div>
-                <div class="social-pills">
-                    <a href="https://facebook.com/tiepkcdhv" target="_blank" class="pill fb"><i class="fab fa-facebook"></i> Facebook</a>
-                    <a href="https://tiktok.com/@tiepkcdhv" target="_blank" class="pill tt"><i class="fab fa-tiktok"></i> Tiktok</a>
-                    <a href="https://instagram.com/tiepkcdhv99" target="_blank" class="pill ig"><i class="fab fa-instagram"></i> Instagram</a>
-                </div>
-            </div>
+    <p id="khong-ket-qua" class="empty" hidden><i class="fa-regular fa-face-frown"></i> Không tìm thấy tài liệu phù hợp. Thử từ khóa ngắn hơn nhé.</p>
 
-            <div class="profile-body">
-                <div class="info-section">
-                    <h4 class="section-h"><i class="fas fa-university"></i> HÀNH TRÌNH HỌC VẤN</h4>
-                    <div class="timeline">
-                        <div class="timeline-item">
-                            <span class="year">2014 - 2017</span>
-                            <p><strong>Cấp 3:</strong> THPT Chuyên Đại học Vinh</p>
-                        </div>
-                        <div class="timeline-item">
-                            <span class="year">2017 - 2021</span>
-                            <p><strong>Đại học:</strong> Sư phạm Toán chất lượng cao - ĐH Vinh</p>
-                        </div>
-                        <div class="timeline-item">
-                            <span class="year">2022 - 2024</span>
-                            <p><strong>Cao học:</strong> Thạc sĩ Lý thuyết xác suất và thống kê Toán học - ĐH Vinh</p>
-                        </div>
+    <div id="vung-banthan" class="page-content" hidden>
+        <div class="profile-wrapper">
+            <h3 class="box-title-main">ABOUT ME</h3>
+
+            <div class="profile-container-inner">
+                <div class="profile-sidebar">
+                    <div class="image-container">
+                        <img src="hinhtiep.jpg" class="avatar-modern" alt="Ảnh đại diện">
+                    </div>
+                    <div class="social-pills">
+                        <a href="https://facebook.com/tiepkcdhv" target="_blank" rel="noopener noreferrer" class="pill fb"><i class="fab fa-facebook"></i> Facebook</a>
+                        <a href="https://tiktok.com/@tiepkcdhv" target="_blank" rel="noopener noreferrer" class="pill tt"><i class="fab fa-tiktok"></i> Tiktok</a>
+                        <a href="https://instagram.com/tiepkcdhv99" target="_blank" rel="noopener noreferrer" class="pill ig"><i class="fab fa-instagram"></i> Instagram</a>
                     </div>
                 </div>
 
-                <div class="info-section">
-                    <h4 class="section-h"><i class="fas fa-gamepad"></i> SỞ THÍCH & ĐAM MÊ</h4>
-                    <div class="hobby-tags">
-                        <span class="tag">Giải toán<i class="fa-solid fa-pen"></i></span>
-                        <span class="tag">Lập trình<i class="fa-brands fa-python"></i></span>
-                        <span class="tag">Cờ vua<i class="fa-solid fa-chess-pawn"></i></span>
-                        <span class="tag">Cầu lông<i class="fa-solid fa-shuttlecock"></i></span>
-                        <span class="tag">Bóng đá<i class="fa-solid fa-futbol"></i></span>
-                        <span class="tag">Billiards<i class="fa-solid fa-bowling-ball"></i></span>
+                <div class="profile-body">
+                    <div class="info-section">
+                        <h4 class="section-h"><i class="fas fa-university"></i> HÀNH TRÌNH HỌC VẤN</h4>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <span class="year">2014 - 2017</span>
+                                <p><strong>Cấp 3:</strong> THPT Chuyên Đại học Vinh</p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="year">2017 - 2021</span>
+                                <p><strong>Đại học:</strong> Sư phạm Toán chất lượng cao - ĐH Vinh</p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="year">2022 - 2024</span>
+                                <p><strong>Cao học:</strong> Thạc sĩ Lý thuyết xác suất và thống kê Toán học - ĐH Vinh</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-section">
+                        <h4 class="section-h"><i class="fas fa-gamepad"></i> SỞ THÍCH & ĐAM MÊ</h4>
+                        <div class="hobby-tags">
+                            <span class="tag">Giải toán <i class="fa-solid fa-pen"></i></span>
+                            <span class="tag">Lập trình <i class="fa-brands fa-python"></i></span>
+                            <span class="tag">Cờ vua <i class="fa-solid fa-chess-pawn"></i></span>
+                            <span class="tag">Cầu lông <i class="fa-solid fa-table-tennis-paddle-ball"></i></span>
+                            <span class="tag">Bóng đá <i class="fa-solid fa-futbol"></i></span>
+                            <span class="tag">Billiards <i class="fa-solid fa-bowling-ball"></i></span>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </div>
-</div>
 </main>
 
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
