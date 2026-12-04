@@ -620,3 +620,18 @@ iframe {
 .exam-icon.other {
     color: #64748b;
 }
+
+
+.welcome-image {
+    width: 75%;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.welcome-image img {
+    width: 75%;
+    max-width: 75%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
