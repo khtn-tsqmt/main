@@ -111,43 +111,42 @@ const DU_LIEU = [
     ],
   },
 
-  // ===== ĐỀ THI THỬ THPT QUỐC GIA =====
+  // ===== SỔ SÁCH ĐẢNG =====
   {
-    id: "vung-thi-thu-2025",
-    tieude: "ĐỀ THI THỬ THPT QUỐC GIA",
+    id: "so-sach-dang",
+    tieude: "Sổ sách Đảng",
     nhom: [
       {
-        ten: "Năm học 2025-2026",
+        ten: "Năm 2026-2027",
         tailieu: [
-          { ten: "Đề thi thử cụm liên trường THPT Hà Tĩnh", mota: "Năm học 2025-2026", file: "thi-thu-ha-tinh.pdf" },
-          { ten: "Đề thi thử trường THPT Cửa Lò", mota: "Năm học 2025-2026", file: "thi-thu-cua-lo.pdf" },
-          { ten: "Đề thi thử cụm trường Phan Bội Châu - Chuyên Hà Tĩnh lần 2", mota: "Năm học 2025 - 2026", file: "thi-thu-phan-2.pdf" },
-          { ten: "Đề thi thử liên trường Nghệ An lần 2", mota: "Năm học 2025-2026", file: "thi-thu-nghe-an-2.pdf" },
-          { ten: "Đề thi thử liên trường Nghệ An lần 1", mota: "Năm học 2025-2026", file: "thi-thu-nghe-an-1.pdf" },
-          { ten: "Đề thi thử cụm trường Phan Bội Châu - Chuyên Hà Tĩnh lần 1", mota: "Năm học 2025-2026", file: "thi-thu-phan-1.pdf" },
-          { ten: "Đề thi thử chuyên Đại học Vinh", mota: "Năm học 2025-2026", file: "thithubo.pdf" },
+          { ten: "Bản kiểm điểm Đảng viên", mota: "Năm 2026", file: "tai-lieu/So-sach/Đảng/ban-kiem-diem-mau.docx" },
+          { ten: "Đăng ký theo dõi học tập chính trị", mota: "Năm 2026", file: "tai-lieu/So-sach/Đảng/dang-ky-theo-doi-hoc-tap-chinh-tri.docx" },
+          { ten: "Danh sách Đảng viên", mota: "Năm 2026", file: "tai-lieu/So-sach/Đảng/danh-sach-dang-vien.docx" },
+          { ten: "Tổng hợp phân loại tư tưởng", mota: "Năm 2026", file: "tai-lieu/So-sach/Đảng/tong_hop_phan_loai_tu_tuong.docx" },
+          { ten: "Dự thảo Nghị quyết 2027", mota: "Năm 2026", file: "tai-lieu/So-sach/Đảng/du-thao-nghi-quyet-2027.docx" },
+          { ten: "Bản kiểm điểm tập thể Chi bộ", mota: "Năm 2026", file: "tai-lieu/So-sach/Đảng/kiem-diem-tap-the-chi-bo.docx" },          
+          { ten: "Tự đánh giá Chi bộ", mota: "Năm 2026", file: "tai-lieu/So-sach/Đảng/tu-danh-gia-chi-bo.docx" },
         ],
       },
       {
-        ten: "Năm học 2024-2025",
+        ten: "Năm 2027-2028",
         tailieu: [
-          { ten: "Đề thi thử liên trường Nghệ An lần 3", mota: "Năm học 2024-2025", file: "thi-thu-nghe-an-3-2025.pdf" },
-          { ten: "Đề thi thử liên trường Nghệ An lần 2", mota: "Năm học 2024-2025", file: "thi-thu-nghe-an-2-2025.pdf" },
         ],
       },
     ],
   },
 
-  // ===== TÀI LIỆU TOÁN 10 =====
+  // ===== MẪU GIẤY TỜ =====
   {
-    id: "vung-tai-lieu-10",
-    tieude: "TÀI LIỆU TOÁN 10",
+    id: "mau-giay-to",
+    tieude: "MẪU GIẤY TỜ",
     tailieu: [
-      { ten: "BA ĐƯỜNG CÔNIC SỐ 2", mota: "Năm học 2025 - 2026", file: "ba-duong-conic-2.pdf" },
-      { ten: "BA ĐƯỜNG CÔNIC SỐ 1", mota: "Năm học 2025 - 2026", file: "ba-duong-conic.pdf" },
-      { ten: "PHƯƠNG TRÌNH ĐƯỜNG TRÒN", mota: "Năm học 2025 - 2026", file: "pt-dt-10.pdf" },
-      { ten: "QUY TẮC ĐẾM", mota: "Năm học 2025 - 2026", file: "quy-tac-dem-10.pdf" },
-      { ten: "HOÁN VỊ - TỔ HỢP - CHỈNH HỢP", mota: "Năm học 2025 - 2026", file: "hoan-vi-to-hop-10.pdf" },
+      { ten: "Mẫu đánh giá phân loại QNCN", mota: "Năm 2026", file: "tai-lieu/So-sach/Mẫu/danh-gia-phan-loai-qncn.docx" },
+      { ten: "Mẫu khai mạc Giao lưu Văn hóa", mota: "Năm 2026", file: "tai-lieu/So-sach/Mẫu/khai-mac-giao-luu-van-hoa.docx" },
+      { ten: "Nhãn dán sổ Đảng", mota: "Năm 2026", file: "tai-lieu/So-sach/Mẫu/nhan-dan-so-dang.docx" },
+      { ten: "Sổ đầu bài", mota: "Năm 2026", file: "tai-lieu/So-sach/Mẫu/so-dau-bai.docx" },
+      { ten: "Sổ tay giáo viên", mota: "Năm 2026", file: "tai-lieu/So-sach/Mẫu/so-tay-giao-vien.docx" },
+      { ten: "Tờ khai tham gia đóng BHXH", mota: "Năm 2026", file: "tai-lieu/So-sach/Mẫu/to-khai-bhxh.docx" },
     ],
   },
 
