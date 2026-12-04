@@ -1,14 +1,88 @@
 // ===== 1. Tạo giao diện từ dữ liệu trong data.js =====
 function taoThe(tl) {
+
+    // Lấy phần mở rộng của file
+    const duoiFile = tl.file.split('.').pop().toLowerCase();
+
+    // Khởi tạo thông tin định dạng
+    let icon = "fa-file";
+    let loaiFile = "other";
+    let linkXem = tl.file;
+
+    // Nhận diện định dạng file
+    switch (duoiFile) {
+
+        case "pdf":
+            icon = "fa-file-pdf";
+            loaiFile = "pdf";
+            break;
+
+        case "doc":
+        case "docx":
+            icon = "fa-file-word";
+            loaiFile = "word";
+
+            // Sử dụng Microsoft Office Online để xem Word
+            linkXem = `https://view.officeapps.live.com/op/view.aspx?src=${encodeURIComponent(
+                new URL(tl.file, window.location.href).href
+            )}`;
+            break;
+
+        case "xls":
+        case "xlsx":
+            icon = "fa-file-excel";
+            loaiFile = "excel";
+            break;
+
+        case "ppt":
+        case "pptx":
+            icon = "fa-file-powerpoint";
+            loaiFile = "powerpoint";
+            break;
+
+        default:
+            icon = "fa-file-lines";
+            loaiFile = "other";
+    }
+
+    // Tạo giao diện thẻ tài liệu
     return `
         <div class="exam-card">
-            <div class="exam-icon"><i class="fa fa-file-pdf"></i></div>
+
+            <div class="exam-icon ${loaiFile}">
+                <i class="fa-solid ${icon}"></i>
+            </div>
+
             <div class="exam-info">
+
                 <strong>${tl.ten}</strong>
                 <p>${tl.mota}</p>
-                <a href="${tl.file}" target="_blank" class="view-btn">XEM ĐỀ THI</a>
+
+                <div class="exam-actions">
+
+                    <a href="${linkXem}"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="view-btn">
+
+                        <i class="fa-solid fa-eye"></i>
+                        XEM TÀI LIỆU
+                    </a>
+
+                    <a href="${tl.file}"
+                       download
+                       class="download-btn">
+
+                        <i class="fa-solid fa-download"></i>
+                        TẢI VỀ
+                    </a>
+
+                </div>
+
             </div>
-        </div>`;
+
+        </div>
+    `;
 }
 
 function taoLuoi(danhSach) {

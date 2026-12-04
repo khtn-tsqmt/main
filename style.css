@@ -537,3 +537,86 @@ iframe {
     border-radius: 0 20px 20px 0;
     cursor: pointer;
 }
+
+
+/* ========================================
+   GIAO DIỆN THẺ TÀI LIỆU
+======================================== */
+
+/* Nhóm hai nút thao tác */
+.exam-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+}
+
+/* Thiết kế chung cho hai nút */
+.view-btn,
+.download-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 9px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+/* Nút xem tài liệu */
+.view-btn {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+/* Nút tải tài liệu */
+.download-btn {
+    background: #e5e7eb;
+    color: #374151;
+}
+
+/* Hiệu ứng khi di chuột */
+.view-btn:hover {
+    background: #1d4ed8;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.download-btn:hover {
+    background: #d1d5db;
+    color: #111827;
+    transform: translateY(-2px);
+}
+
+/* ========================================
+   MÀU ICON THEO ĐỊNH DẠNG FILE
+======================================== */
+
+/* PDF */
+.exam-icon.pdf {
+    color: #e53935;
+}
+
+/* WORD */
+.exam-icon.word {
+    color: #2874c7;
+}
+
+/* EXCEL */
+.exam-icon.excel {
+    color: #16834a;
+}
+
+/* POWERPOINT */
+.exam-icon.powerpoint {
+    color: #d65b32;
+}
+
+/* Các định dạng khác */
+.exam-icon.other {
+    color: #64748b;
+}
