@@ -81,15 +81,17 @@ const DU_LIEU = [
     tailieu: [
       { ten: "Đề thi giữa học kì I", mota: "Năm học 2026 - 2027", file: "tai-lieu/Toan-hoc/de-thi/Toan-10/gk1-111.docx" },
     ],
+
   },
 
-  // ===== ĐỀ CƯƠNG ÔN TẬP TOÁN 9 =====
+  // ===== KẾ HOẠCH BÀI DẠY =====
   {
-    id: "vung-de-cuong-9-gk2",
-    tieude: "ĐỀ CƯƠNG ÔN TẬP TOÁN 9",
+    id: "ke-hoach-bai-day",
+    tieude: "KẾ HOẠCH BÀI DẠY",
     tailieu: [
-      { ten: "Đề cương ôn tập toán 9 - giữa kì II", mota: "Năm học 2025 - 2026", file: "decuong9.pdf" },
+      { ten: "Phân phối chương trình Toán 10", mota: "Năm học 2026 - 2027", file: "tai-lieu/Toan-hoc/ke-hoach/Toan-10/PPCT.docx" },
     ],
+
   },
 
   // ===== ĐỀ THI GIỮA KÌ II TOÁN 9 =====
